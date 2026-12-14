@@ -1,0 +1,60 @@
+{
+  "results": [
+    {
+      "model": "buildvision-hazards-v0.3.onnx",
+      "model_mb": 44.77,
+      "threads": 1,
+      "input_shape": [
+        1,
+        3,
+        640,
+        640
+      ],
+      "runs": 20,
+      "mean_ms": 274.4,
+      "median_ms": 272.91,
+      "p95_ms": 281.81,
+      "min_ms": 270.39,
+      "max_ms": 281.95,
+      "fps": 3.64
+    },
+    {
+      "model": "buildvision-hazards-v0.3.onnx",
+      "model_mb": 44.77,
+      "threads": 2,
+      "input_shape": [
+        1,
+        3,
+        640,
+        640
+      ],
+      "runs": 20,
+      "mean_ms": 205.89,
+      "median_ms": 198.71,
+      "p95_ms": 248.15,
+      "min_ms": 169.26,
+      "max_ms": 274.8,
+      "fps": 4.86
+    },
+    {
+      "model": "buildvision-hazards-v0.3.onnx",
+      "model_mb": 44.77,
+      "threads": 4,
+      "input_shape": [
+        1,
+        3,
+        640,
+        640
+      ],
+      "runs": 20,
+      "mean_ms": 330.36,
+      "median_ms": 305.25,
+      "p95_ms": 486.78,
+      "min_ms": 204.06,
+      "max_ms": 498.46,
+      "fps": 3.03
+    }
+  ],
+  "verdict": "Fastest: buildvision-hazards-v0.3.onnx at 2 threads \u2014 205.9 ms mean, p95 248.2 ms, 4.9 FPS (1.33x vs 1 thread). Verdict: below real-time on this CPU \u2014 consider a smaller/nano model, frame stride, or GPU.",
+  "note": "Measured on a shared cloud CPU (4 vCPU); a typical laptop CPU is usually faster. Warmup runs excluded; synthetic input tensor."
+}
